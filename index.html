@@ -67,6 +67,16 @@ footer .support-buttons{margin:0}.support-buttons:has(.bmc-btn) .fallback{displa
 .graph{background-color:#f8f6fc;background-image:linear-gradient(#8a75ac1a 1px,transparent 1px),linear-gradient(90deg,#8a75ac1a 1px,transparent 1px);background-size:21px 21px;background-position:center}
 details{margin-top:52px;border-top:1px solid var(--rule);padding-top:23px}summary{cursor:pointer;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'＋';float:right}details[open] summary:after{content:'−'}ol{padding-left:1.5em;color:#53656f}
 @media(max-width:800px){.gallery{grid-template-columns:1fr;gap:36px}.feature p{max-width:none}.feature h3{font-size:23px;margin-top:16px}.features h2{margin-bottom:28px}.art{height:190px}.covers i{max-width:86px}}
+.periods{display:flex;gap:8px;max-width:390px;margin:10px 0 23px}
+.periods button{flex:1;font-size:15px;font-weight:600;line-height:1.5;padding:10px 0;background:#fff;color:#445760;border:1px solid #d7dfe3;border-radius:10px}
+.periods small{font-weight:400;display:block;font-size:clamp(10px,2.7vw,12px)}
+.periods button[aria-pressed=true]{border-color:var(--tone);box-shadow:inset 0 0 0 1px var(--tone);background:#f5f8fa;color:var(--tone)}
+footer{flex-direction:column;padding:36px 0;gap:18px}footer>strong{font-size:17px;color:var(--ink)}footer>a{margin-top:10px}
+footer .support-buttons .bmc-btn,footer .fallback{box-sizing:border-box!important;height:30px!important;min-height:30px!important;width:223px!important;display:inline-flex;align-items:center;justify-content:center;padding:0!important}
+footer .support-buttons .bmc-btn-text{font-size:20px!important;line-height:1!important}
+footer .support-buttons .bmc-btn svg{width:18px!important;height:21px!important}
+footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
+@media(max-width:840px){.selector{margin-top:0}.periods{max-width:430px}}
 </style></head>
 <body>
 <header><div class="brand" aria-hidden="true"><i></i><i></i><i></i></div><span>PDF PLANNER &nbsp; / &nbsp; 2027</span></header>
@@ -76,7 +86,10 @@ details{margin-top:52px;border-top:1px solid var(--rule);padding-top:23px}summar
 <div class="top"><h1>2027 Dialy</h1>
 <p class="intro">年間カレンダーから、書きたい週へひとタップ。<br>iPadで使える日曜始まりの手書き手帳です。</p>
 <div class="meta"><span>全91ページ</span><span>横向き 16:10</span><span>日本の祝日入り</span></div></div>
-<div class="selector"><h2 id="label">カラーを選ぶ</h2>
+<div class="selector"><h2 id="period-title">始まりを選ぶ</h2>
+<div class="periods" role="group" aria-labelledby="period-title">
+<button data-start="jan" aria-pressed="true">1月始まり<small>2027年1月〜12月</small></button>
+<button data-start="apr" aria-pressed="false">4月始まり<small>2027年4月〜2028年3月</small></button></div><h2 id="label">カラーを選ぶ</h2>
 <div class="choices" role="group" aria-labelledby="label">
 <button data-key="SoftGrey" data-name="Soft Grey" style="--sw:#d6d8da" aria-pressed="false"><i></i>Grey</button>
 <button data-key="MistBlue" data-name="Mist Blue" style="--sw:#b5d0e5" aria-pressed="false"><i></i>Blue</button>
@@ -106,30 +119,37 @@ details{margin-top:52px;border-top:1px solid var(--rule);padding-top:23px}summar
 <h3>余白に、ひらめきを。</h3><p>毎月2ページ、合計24ページの5 mm方眼。予定の隣に残したいアイデアも、描きかけの図も、Memoからすぐに。</p></section>
 </div>
 <details><summary>Goodnotesで使い始めるには</summary><ol>
-<li>上のカラーを選び、「PDFをダウンロード」をタップします。</li>
+<li>開始月とカラーを選び、「PDFをダウンロード」をタップします。</li>
 <li>iPadで保存したPDFを開き、共有メニューからGoodnotesに読み込みます。</li>
-<li>閲覧モードで月名をタップすると月間、日付をタップすると週間が開きます。左上の「2027」で年間に戻れます。</li></ol></details>
+<li>閲覧モードで月名をタップすると月間、日付をタップすると週間が開きます。左上の年号で年間に戻れます。</li></ol></details><p id="notice" hidden style="font-size:13px;margin-top:18px">2028年の祝日は予定です。春分の日は国立天文台の予測に基づき3月20日としています。</p>
 </section>
 </main>
-<footer><a href="https://github.com/kameluke/2027Dialy">GitHub ↗</a><div class="support-buttons">
+<footer><strong>手帳づくりの応援はこちらから</strong><div class="support-buttons">
       <a href="https://ko-fi.com/R5R01LNAG4" target="_blank" rel="noopener">
         <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Ko-fiで活動を応援する / Support me on Ko-fi">
       </a>
-      <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="takeshikamel" data-color="#5F7FFF" data-emoji="☕" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00"></script><a class="fallback" href="https://www.buymeacoffee.com/takeshikamel" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
-    </div></footer>
+      <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="takeshikamel" data-color="#5F7FFF" data-emoji="" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00"></script><a class="fallback" href="https://www.buymeacoffee.com/takeshikamel" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
+    </div><a href="https://github.com/kameluke/2027Dialy">GitHub ↗</a></footer>
 <script>
 const $=s=>document.querySelector(s), colors=document.querySelectorAll('[data-key]'),tabs=document.querySelectorAll('[data-id]');
 const tones={SoftGrey:'#505458',MistBlue:'#405D73',SageGreen:'#486456',DustyLavender:'#605477',MonthlyMix:'#344e62'};
 const notes={year:'年間 · 祝日と振替休日を表示',month:'月間 · 週の目標とタスク',week:'週間 · 5時から23時まで',memo:'方眼 · 5 mm角、毎月2ページ'};
-let key='MonthlyMix',nameLabel='Monthly Mix',view='week';
+let april=false,selected=false;let key='MonthlyMix',nameLabel='Monthly Mix',view='week';
 function preview(){
- $('#page').src=key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png';
+ $('#notice').hidden=!april;
+ if(selected){
+ $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf';
+ $('#save small').textContent=(april?'4月':'1月')+' · '+nameLabel;
+ }
+ $('#page').src=april?'april/'+key+'-'+view+'.png':key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png';
  $('#page').alt=nameLabel+' '+notes[view];$('figcaption').textContent=nameLabel+'　／　'+notes[view];
 }
-colors.forEach(b=>b.onclick=()=>{
+const periods=document.querySelectorAll('[data-start]');
+periods.forEach(b=>b.onclick=()=>{april=b.dataset.start==='apr';periods.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));preview()});
+colors.forEach(b=>b.onclick=()=>{selected=true;
  key=b.dataset.key;nameLabel=b.dataset.name;colors.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));
  document.documentElement.style.setProperty('--tone',tones[key]);
- $('#hint').hidden=true;$('#save').href='Diary2027_Wide_'+key+'.pdf';$('#save small').textContent=nameLabel;$('#save').hidden=false;preview();
+ $('#hint').hidden=true;$('#save').hidden=false;preview();
 });
 tabs.forEach(b=>b.onclick=()=>{view=b.dataset.id;tabs.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));preview()});
 </script></body></html>
