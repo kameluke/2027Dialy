@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 Diary — Monthly Mix | Kameluke</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f9f6;color:#263f49;margin:0;font:16px/1.85 Helvetica,Arial,"Hiragino Sans",sans-serif}main,header,footer{width:min(1180px,90%);margin:auto}header,footer,nav{display:flex;align-items:center;justify-content:space-between}header{padding:24px 0;border-bottom:1px solid #dbe2df}strong{font-size:21px;letter-spacing:-.05em}small,.tag{letter-spacing:.12em;font-size:12px;color:#49646f}.tag{display:flex;align-items:center;gap:15px}.tag:before{content:'';width:13px;height:13px;background:#97b4cd;border-radius:100%;box-shadow:18px 0 #abc6ad,36px 0 #c0afd2;margin-right:36px}section{display:grid;grid-template-columns:36fr 64fr;gap:5%;align-items:center;padding:7% 0}h1{font-size:clamp(44px,5.65vw,80px);line-height:1.08;letter-spacing:-.065em;font-weight:400;margin:24px 0}p{color:#48606a}a{color:inherit;text-underline-offset:5px}.dl{display:inline-block;padding:13px 25px;border-radius:8px;background:#294e60;text-decoration:none;color:white;margin:14px 0 9px;font-weight:bold}.dl:hover{background:#376782}aside{font-size:13px;color:#617580}figure{margin:0;min-width:0}img{display:block;width:100%;box-shadow:0 14px 36px #2e40531a;border:1px solid #dce3e6;border-radius:6px}nav{justify-content:center;gap:6%;margin:20px 0 0}button{font:inherit;cursor:pointer;border:0;background:none;padding:3px;color:#617580;border-bottom:2px solid transparent}button[aria-pressed=true]{border-color:#335669;color:#233e50;font-weight:bold}#hint{text-align:center;font-size:14px;margin:10px 0 0}article{border-top:1px solid #dbe2df;padding:28px 0;display:grid;grid-template-columns:1fr 1fr;gap:6%}h2{font-size:18px;margin:0}article p{font-size:15px;margin:8px 0}footer{padding:22px 0 36px;border-top:1px solid #dbe2df;font-size:13px}@media(max-width:800px){section,article{grid-template-columns:100%;gap:30px}section{padding:35px 0}header{padding:14px 0}h1{font-size:54px;margin:16px 0}article{gap:18px}nav{margin-top:13px}}
+</style></head>
+<body><header><strong>Kameluke</strong><small>PDF DIARY / 2027</small></header>
+<main><section><div><div class="tag">MONTHLY MIX</div><h1>2027 Diary</h1>
+<p>年間カレンダーから、書きたい週へひとタップ。月ごとに淡い青、緑、ラベンダーが巡る、iPad用の手書き手帳です。</p>
+<a class="dl" href="./Diary2027_Wide_MonthlyMix.pdf" download>↓　PDFをダウンロード</a>
+<aside>約760 KB ・ 91ページ ・ 横向き 16:10</aside></div>
+<figure><img id="page" src="week.png" width="1563" height="977" style="height:auto" alt="週間ページ"><nav aria-label="ページ見本">
+<button data-id="year" aria-pressed="false">年間</button><button data-id="month" aria-pressed="false">月間</button><button data-id="week" aria-pressed="true">週間</button><button data-id="memo" aria-pressed="false">方眼</button></nav><p id="hint" aria-live="polite">日曜始まり。5時から23時までの予定と、自由に使えるメモ欄。</p></figure></section>
+<article><div><h2>Goodnotesに読み込む</h2><p>ダウンロードしたPDFをiPadで開き、共有メニューからGoodnotesに読み込みます。ページ内のリンクは閲覧モードでタップできます。</p></div>
+<div><h2>月や週を行き来する</h2><p>年間カレンダーの月名から月間へ、日付から週間へ。左上の「2027」で年間に戻れます。「Memo」で各月の方眼2ページを切り替えられます。</p></div></article></main>
+<footer>Design by Kameluke<a href="Diary2027_Wide_MonthlyMix.pdf">PDFを開く ↗</a></footer>
+<script>
+const notes={year:'日本の祝日と振替休日を淡い赤で表示。',month:'週ごとの目標と、月のタスクやメモを一緒に。',week:document.querySelector('#hint').textContent,memo:'各月に2ページ。図やアイデアを書き込める5 mm方眼。'};
+const buttons=document.querySelectorAll('button'),pic=document.querySelector('#page');
+buttons.forEach(b=>b.onclick=()=>{buttons.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));pic.src=b.dataset.id+'.png';pic.alt=b.textContent+'ページ';document.querySelector('#hint').textContent=notes[b.dataset.id]});
+</script></body></html>
