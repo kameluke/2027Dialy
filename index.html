@@ -52,6 +52,21 @@ footer>div{display:flex;gap:20px;flex-wrap:wrap}
   .support-buttons .bmc-btn svg { height: 15px; width: 15px; transform: none; }
   .support-buttons .bmc-btn-text { margin-left: 6px; font-size: 13px !important; }
 footer .support-buttons{margin:0}.support-buttons:has(.bmc-btn) .fallback{display:none}.fallback{background:#5f7fff;color:white;padding:2px 12px;border-radius:8px}
+.features{padding:clamp(44px,6vw,84px) 0 40px;border-top:1px solid var(--rule)}
+.features h2{font-size:clamp(34px,4.3vw,62px);letter-spacing:-.055em;line-height:1.23;color:#1d252d;margin:0 0 44px;font-weight:650}
+.features h2 span{color:#78858e}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:2%}
+.feature{min-width:0}.feature h3{font-weight:650;font-size:clamp(19px,1.8vw,26px);letter-spacing:-.04em;line-height:1.4;color:#202a31;margin:24px 0 10px}
+.feature p{font-size:15px;line-height:1.85;max-width:24em;color:#59656f}
+.art{height:clamp(155px,16vw,214px);display:flex;align-items:center;justify-content:center;border-radius:20px;overflow:hidden;position:relative;background:#f6f7f9}
+.covers i{position:absolute;width:25%;max-width:97px;aspect-ratio:.74;bottom:14%;border-radius:4px 9px 9px 4px;box-shadow:inset 3px 0 2px #0001,0 6px 16px #1d37521a;transform-origin:50% 110%;background:#d7dadc;transform:rotate(-34deg)}
+.covers i:nth-child(2){background:#c3d9ec;transform:rotate(-17deg)}.covers i:nth-child(3){background:#c7dfcc;transform:none}.covers i:nth-child(4){background:#d6c9ec;transform:rotate(17deg)}.covers i:nth-child(5){background:linear-gradient(150deg,#c7ddef,#d4e7d9 53%,#e3d9ef);transform:rotate(34deg)}
+.covers i:last-child:after{content:'2027';position:absolute;top:38%;width:100%;text-align:center;font:16px Helvetica,Arial;color:#44566c}
+.cal{background:#eef5fc}.cal div{background:white;border-radius:14px;box-shadow:0 8px 24px #25445d10;display:grid;grid-template-columns:repeat(7,1fr);width:88%;max-width:290px;padding:17px 10px 21px;align-items:center;text-align:center;color:#405d73;font:15px Helvetica,Arial}
+.cal b{grid-column:1/-1;text-align:left;padding:0 0 15px 10px;font-size:18px}.cal span{position:relative;line-height:34px;z-index:0}.cal span:nth-child(5){color:white}.cal span:nth-child(5):before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:33px;height:33px;background:#537da1;border-radius:50%;box-shadow:0 0 0 5px #e6f0fa;z-index:-1}
+.graph{background-color:#f8f6fc;background-image:linear-gradient(#8a75ac1a 1px,transparent 1px),linear-gradient(90deg,#8a75ac1a 1px,transparent 1px);background-size:21px 21px;background-position:center}
+details{margin-top:52px;border-top:1px solid var(--rule);padding-top:23px}summary{cursor:pointer;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}summary:after{content:'＋';float:right}details[open] summary:after{content:'−'}ol{padding-left:1.5em;color:#53656f}
+@media(max-width:800px){.gallery{grid-template-columns:1fr;gap:36px}.feature p{max-width:none}.feature h3{font-size:23px;margin-top:16px}.features h2{margin-bottom:28px}.art{height:190px}.covers i{max-width:86px}}
 </style></head>
 <body>
 <header><div class="brand" aria-hidden="true"><i></i><i></i><i></i></div><span>PDF PLANNER &nbsp; / &nbsp; 2027</span></header>
@@ -77,8 +92,24 @@ footer .support-buttons{margin:0}.support-buttons:has(.bmc-btn) .fallback{displa
 <nav aria-label="ページ見本"><button data-id="year" aria-pressed="false">年間</button><button data-id="month" aria-pressed="false">月間</button><button data-id="week" aria-pressed="true">週間</button><button data-id="memo" aria-pressed="false">方眼</button></nav>
 <figcaption aria-live="polite">Monthly Mix　／　週間 · 5時から23時まで</figcaption></figure>
 </section>
-<article><div><h2>Goodnotesに読み込む</h2><p>色を選んでPDFを保存し、iPadの共有メニューからGoodnotesに読み込みます。ページ内のリンクは閲覧モードでタップできます。</p></div>
-<div><h2>月や週を行き来する</h2><p>年間カレンダーの月名から月間へ、日付から週間へ。左上の「2027」で年間に戻り、「Memo」で各月の方眼2ページを切り替えられます。</p></div></article>
+<section class="features" aria-label="手帳の特長">
+<h2>一年を見渡す。<br><span>今日に書き込む。</span></h2>
+<div class="gallery">
+<section class="feature">
+<div class="art covers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+<h3>一年を、好きな色で。</h3><p>ずっと使いたい一色を、4つの淡い色から。月ごとに気分を変えるなら、青、緑、ラベンダーが巡るMonthly Mixを。</p></section>
+<section class="feature">
+<div class="art cal" aria-hidden="true"><div><b>January</b><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span></div></div>
+<h3>その週へ、ひとタップ。</h3><p>年間カレンダーで日付に触れると、その週の予定が開きます。朝5時から夜11時まで、7日分が一画面に。</p></section>
+<section class="feature">
+<div class="art graph" aria-hidden="true"><svg viewBox="0 0 250 108" width="240" fill="none" stroke="#776993" stroke-width="3.5" stroke-linecap="round"><path d="M23 77C63 67 120 2 94 22S53 109 108 66S136 49 133 65Q130 76 155 56C165 48 146 76 173 66Q199 55 223 58"/><path d="M98 89Q157 76 204 80" stroke-width="2"/></svg></div>
+<h3>余白に、ひらめきを。</h3><p>毎月2ページ、合計24ページの5 mm方眼。予定の隣に残したいアイデアも、描きかけの図も、Memoからすぐに。</p></section>
+</div>
+<details><summary>Goodnotesで使い始めるには</summary><ol>
+<li>上のカラーを選び、「PDFをダウンロード」をタップします。</li>
+<li>iPadで保存したPDFを開き、共有メニューからGoodnotesに読み込みます。</li>
+<li>閲覧モードで月名をタップすると月間、日付をタップすると週間が開きます。左上の「2027」で年間に戻れます。</li></ol></details>
+</section>
 </main>
 <footer><a href="https://github.com/kameluke/2027Dialy">GitHub ↗</a><div class="support-buttons">
       <a href="https://ko-fi.com/R5R01LNAG4" target="_blank" rel="noopener">
