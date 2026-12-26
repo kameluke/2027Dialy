@@ -1,23 +1,104 @@
 <!doctype html>
-<html lang="ja"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2027 Dialy — 全5種類</title>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 Dialy | iPad用PDF手帳</title>
 <style>
-*{box-sizing:border-box}body{background:#f8f9f6;color:#263f49;margin:0;font:16px/1.85 Helvetica,Arial,"Hiragino Sans",sans-serif}main,header,footer{width:min(1180px,90%);margin:auto}header,footer,nav{display:flex;align-items:center;justify-content:space-between}header{padding:24px 0;border-bottom:1px solid #dbe2df}strong{font-size:21px;letter-spacing:-.05em}small,.tag{letter-spacing:.12em;font-size:12px;color:#49646f}.tag{display:flex;align-items:center;gap:15px}.tag:before{content:'';width:13px;height:13px;background:#97b4cd;border-radius:100%;box-shadow:18px 0 #abc6ad,36px 0 #c0afd2;margin-right:36px}section{display:grid;grid-template-columns:36fr 64fr;gap:5%;align-items:center;padding:7% 0}h1{font-size:clamp(44px,5.65vw,80px);line-height:1.08;letter-spacing:-.065em;font-weight:400;margin:24px 0}p{color:#48606a}a{color:inherit;text-underline-offset:5px}.dl{display:inline-block;padding:13px 25px;border-radius:8px;background:#294e60;text-decoration:none;color:white;margin:14px 0 9px;font-weight:bold}.dl:hover{background:#376782}aside{font-size:13px;color:#617580}figure{margin:0;min-width:0}img{display:block;width:100%;box-shadow:0 14px 36px #2e40531a;border:1px solid #dce3e6;border-radius:6px}nav{justify-content:center;gap:6%;margin:20px 0 0}button{font:inherit;cursor:pointer;border:0;background:none;padding:3px;color:#617580;border-bottom:2px solid transparent}button[aria-pressed=true]{border-color:#335669;color:#233e50;font-weight:bold}#hint{text-align:center;font-size:14px;margin:10px 0 0}article{border-top:1px solid #dbe2df;padding:28px 0;display:grid;grid-template-columns:1fr 1fr;gap:6%}h2{font-size:18px;margin:0}article p{font-size:15px;margin:8px 0}footer{padding:22px 0 36px;border-top:1px solid #dbe2df;font-size:13px}@media(max-width:800px){section,article{grid-template-columns:100%;gap:30px}section{padding:35px 0}header{padding:14px 0}h1{font-size:54px;margin:16px 0}article{gap:18px}nav{margin-top:13px}}
-section{grid-template-columns:41fr 59fr;gap:4%;padding:4% 0}h1{font-size:clamp(33px,3.8vw,50px);margin:12px 0}table{border-collapse:collapse;width:100%;margin:16px 0 10px;font-size:15px;line-height:1.4}th,td{padding:9px 3px;text-align:center;border-bottom:1px solid #dbe2df}thead th{font-size:13px;font-weight:400;color:#536974}th:first-child{text-align:left}tbody th{display:flex;align-items:center;gap:8px;border:0}tbody tr{border-bottom:1px solid #dbe2df}th small{display:block;letter-spacing:0;font-weight:400;margin-top:2px}.sw{width:32px;height:29px;border-radius:5px;display:flex;overflow:hidden}.sw i{flex:1}.get{background:#294e60;color:white;border-radius:6px;padding:9px 14px;display:inline-block;text-decoration:none;white-space:nowrap}.get:hover{background:#477187}td:nth-child(2){font-size:14px}figcaption{display:flex;justify-content:space-between;font-size:16px;margin-bottom:12px}figcaption span{font-size:13px;color:#617580}article{grid-template-columns:repeat(3,1fr);gap:4%}article p{font-size:14px}@media(max-width:900px){section,article{grid-template-columns:100%;gap:24px}section{padding:28px 0}article{gap:18px}table{font-size:14px}.get{padding:10px}.sw{width:24px}th small{font-size:11px}}
-.support{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;border-top:1px solid #dbe2df;padding:27px 0;font-size:14px}.support a{display:inline-flex;align-items:center;gap:9px;border-radius:8px;padding:9px 16px;text-decoration:none;font-weight:600;background:#e3eef7;color:#294e60}.support a:last-child{background:#f6ebc5;color:#544524}.support a:hover{text-decoration:underline}.support span{margin-right:8px}@media(max-width:600px){.support span{width:100%;text-align:center;margin:0}}
+*{box-sizing:border-box}
+:root{--ink:#223741;--muted:#61727b;--rule:#e6ebed;--tone:#344e62}
+body{margin:0;background:white;color:var(--ink);font:15px/1.85 "Helvetica Neue",Helvetica,Arial,"Hiragino Sans",sans-serif;-webkit-font-smoothing:antialiased}
+main,header,footer{width:min(1190px,90%);margin:auto}
+header,footer,nav,.choices,.meta{display:flex;align-items:center}
+header,footer{justify-content:space-between;padding:24px 0}
+header{border-bottom:1px solid var(--rule);font-size:11px;letter-spacing:.17em;color:var(--muted)}
+.brand{display:flex;gap:5px;align-items:center}
+.brand i{width:11px;height:11px;border-radius:50%;background:#b2ccdf}.brand i:nth-child(2){background:#b2cbbd}.brand i:last-child{background:#ccbfdd}
+.hero{display:grid;grid-template-columns:36fr 64fr;gap:5%;align-items:center;padding:clamp(48px,6vw,95px) 0}
+h1{font-weight:400;letter-spacing:-.063em;line-height:1.1;font-size:clamp(49px,5.6vw,78px);margin:0 0 20px}
+p{color:#53656f;margin:0}
+.intro{max-width:25em}
+.meta{gap:12px;font-size:13px;color:var(--muted);margin-top:12px}
+.meta span+span{border-left:1px solid #d6dfe3;padding-left:12px;line-height:1}
+h2{font-size:15px;margin:0 0 8px;font-weight:600}
+.selector{margin-top:34px}
+.choices{justify-content:space-between;gap:4px;max-width:390px}
+button{background:none;font:inherit;color:inherit;cursor:pointer;padding:0;border:0}
+.choices button{font-size:12px;color:var(--muted);display:grid;justify-items:center;gap:10px;min-width:46px;padding:10px 3px 5px}
+.choices i{width:clamp(38px,3.7vw,48px);aspect-ratio:1;background:var(--sw);border-radius:50%;box-shadow:inset 0 0 0 1px #00000008;outline-offset:4px}
+.choices button:hover i{outline:1px solid #cad3da}
+.choices button[aria-pressed=true] i{outline:2px solid var(--tone)}
+.choices button[aria-pressed=true]{color:var(--ink);font-weight:600}
+#download{min-height:75px;display:flex;align-items:center;margin-top:10px}
+#hint{font-size:13px;color:var(--muted)}
+#save{background:var(--tone);color:white;text-decoration:none;border-radius:8px;padding:13px 17px;align-items:center;justify-content:space-between;width:min(100%,390px);font-size:14px}
+#save:not([hidden]){display:flex}
+#save:hover{filter:brightness(1.12)}#save small{font-size:12px}
+figure{margin:0;min-width:0}
+figure img{width:100%;display:block;aspect-ratio:1.6;object-fit:contain;border:1px solid #edf0f2;box-shadow:0 12px 35px #253b4a14,0 2px 6px #253b4a08;border-radius:5px}
+nav{justify-content:center;gap:7%;margin:21px 0 9px}
+nav button{font-size:14px;padding:7px 5px;color:var(--muted);border-bottom:2px solid transparent}
+nav button[aria-pressed=true]{color:var(--ink);border-color:var(--tone)}
+figcaption{text-align:center;font-size:13px;color:var(--muted)}
+article{border-top:1px solid var(--rule);display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:32px 0;font-size:14px}
+footer{border-top:1px solid var(--rule);color:var(--muted);font-size:13px;flex-wrap:wrap;gap:12px}
+a{color:inherit;text-underline-offset:4px}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+footer>div{display:flex;gap:20px;flex-wrap:wrap}
+@media(max-width:840px){.hero{display:flex;flex-direction:column;align-items:stretch;gap:25px;padding:32px 0}.copy{display:contents}.top{order:1}figure{order:2}.selector{order:3;margin:0}.intro{max-width:none}h1{margin-bottom:10px}.choices,#save{max-width:430px}article{grid-template-columns:1fr;gap:22px}header{padding:16px 0}nav{margin:12px 0 4px}#download{min-height:58px}footer>div{gap:14px}}
+  .support-buttons { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 12px; margin: 14px 0 2px; }
+  .support-buttons img[alt*="Ko-fi"] { display: block; height: 30px; width: auto; }
+  .support-buttons .bmc-btn-container { display: inline-flex; }
+  .support-buttons .bmc-btn { height: 30px; min-width: 0; padding: 0 12px; border-radius: 8px; line-height: normal; }
+  .support-buttons .bmc-btn svg { height: 15px; width: 15px; transform: none; }
+  .support-buttons .bmc-btn-text { margin-left: 6px; font-size: 13px !important; }
+footer .support-buttons{margin:0}.support-buttons:has(.bmc-btn) .fallback{display:none}.fallback{background:#5f7fff;color:white;padding:2px 12px;border-radius:8px}
 </style></head>
-<body><header><strong>2027 Dialy</strong><small>PDF PLANNER</small></header>
-<main><section><div><div class="tag">5 COLOR EDITIONS</div><h1>カラーを選ぶ</h1>
-<p>日曜始まりのiPad用手帳。好きな色の行で「↓ DL」を押すと、1年分のPDFを保存できます。</p><table><thead><tr><th>バージョン</th><th>見本</th><th>PDF</th></tr></thead><tbody><tr><th scope="row"><span class="sw"><i style="background:#979B9F"></i></span><span>Soft Grey<small>ソフトグレー</small></span></th><td><a href="SoftGrey.png" target="_blank" rel="noopener" aria-label="Soft Greyの週間見本">見る</a></td><td><a class="get" href="Diary2027_Wide_SoftGrey.pdf" download aria-label="Soft Grey PDFをダウンロード">↓ DL</a></td></tr><tr><th scope="row"><span class="sw"><i style="background:#789DB9"></i></span><span>Mist Blue<small>ミストブルー</small></span></th><td><a href="MistBlue.png" target="_blank" rel="noopener" aria-label="Mist Blueの週間見本">見る</a></td><td><a class="get" href="Diary2027_Wide_MistBlue.pdf" download aria-label="Mist Blue PDFをダウンロード">↓ DL</a></td></tr><tr><th scope="row"><span class="sw"><i style="background:#86A691"></i></span><span>Sage Green<small>セージグリーン</small></span></th><td><a href="SageGreen.png" target="_blank" rel="noopener" aria-label="Sage Greenの週間見本">見る</a></td><td><a class="get" href="Diary2027_Wide_SageGreen.pdf" download aria-label="Sage Green PDFをダウンロード">↓ DL</a></td></tr><tr><th scope="row"><span class="sw"><i style="background:#9B8DB7"></i></span><span>Dusty Lavender<small>ダスティラベンダー</small></span></th><td><a href="DustyLavender.png" target="_blank" rel="noopener" aria-label="Dusty Lavenderの週間見本">見る</a></td><td><a class="get" href="Diary2027_Wide_DustyLavender.pdf" download aria-label="Dusty Lavender PDFをダウンロード">↓ DL</a></td></tr><tr><th scope="row"><span class="sw"><i style="background:#789DB9"></i><i style="background:#86A691"></i><i style="background:#9B8DB7"></i></span><span>Monthly Mix<small>月替わりの3色</small></span></th><td><a href="week.png" target="_blank" rel="noopener" aria-label="Monthly Mixの週間見本">見る</a></td><td><a class="get" href="Diary2027_Wide_MonthlyMix.pdf" download aria-label="Monthly Mix PDFをダウンロード">↓ DL</a></td></tr></tbody></table><aside>各約760 KB ・ 91ページ ・ 横向き 16:10</aside></div>
-<figure><figcaption>Monthly Mix <span>月替わり版のページ見本</span></figcaption><img id="page" src="week.png" width="1563" height="977" style="height:auto" alt="週間ページ"><nav aria-label="ページ見本">
-<button data-id="year" aria-pressed="false">年間</button><button data-id="month" aria-pressed="false">月間</button><button data-id="week" aria-pressed="true">週間</button><button data-id="memo" aria-pressed="false">方眼</button></nav><p id="hint" aria-live="polite">日曜始まり。5時から23時までの予定と、自由に使えるメモ欄。</p></figure></section>
-<article><div><h2>5種類の違い</h2><p>単色版は1年を通して同じ色です。Monthly Mixは1月から青、緑、ラベンダーの順に色が変わります。全版に日本の祝日と振替休日を英語で記載しています。</p></div><div><h2>Goodnotesに読み込む</h2><p>ダウンロードしたPDFをiPadで開き、共有メニューからGoodnotesに読み込みます。ページ内のリンクは閲覧モードでタップできます。</p></div>
-<div><h2>月や週を行き来する</h2><p>年間カレンダーの月名から月間へ、日付から週間へ。左上の「2027」で年間に戻れます。「Memo」で各月の方眼2ページを切り替えられます。</p></div></article>
-<div class="support"><span>手帳づくりを応援する</span><a href="https://ko-fi.com/R5R01LNAG4" target="_blank" rel="noopener noreferrer">Ko-fi ↗</a><a href="https://www.buymeacoffee.com/takeshikamel" target="_blank" rel="noopener noreferrer">Buy Me a Coffee ↗</a></div></main>
-<footer>2027 Dialy<a href="https://github.com/kameluke/2027Dialy">GitHub ↗</a></footer>
+<body>
+<header><div class="brand" aria-hidden="true"><i></i><i></i><i></i></div><span>PDF PLANNER &nbsp; / &nbsp; 2027</span></header>
+<main>
+<section class="hero">
+<div class="copy">
+<div class="top"><h1>2027 Dialy</h1>
+<p class="intro">年間カレンダーから、書きたい週へひとタップ。<br>iPadで使える日曜始まりの手書き手帳です。</p>
+<div class="meta"><span>全91ページ</span><span>横向き 16:10</span><span>日本の祝日入り</span></div></div>
+<div class="selector"><h2 id="label">カラーを選ぶ</h2>
+<div class="choices" role="group" aria-labelledby="label">
+<button data-key="SoftGrey" data-name="Soft Grey" style="--sw:#d6d8da" aria-pressed="false"><i></i>Grey</button>
+<button data-key="MistBlue" data-name="Mist Blue" style="--sw:#b5d0e5" aria-pressed="false"><i></i>Blue</button>
+<button data-key="SageGreen" data-name="Sage Green" style="--sw:#bbd4c2" aria-pressed="false"><i></i>Green</button>
+<button data-key="DustyLavender" data-name="Dusty Lavender" style="--sw:#d1c5e4" aria-pressed="false"><i></i>Lavender</button>
+<button data-key="MonthlyMix" data-name="Monthly Mix" style="--sw:linear-gradient(120deg,#b5d0e5 33%,#bbd4c2 33% 66%,#d1c5e4 66%)" aria-pressed="false"><i></i>Mix</button>
+</div>
+<div id="download" aria-live="polite"><p id="hint">Mix は月ごとに青、緑、ラベンダーが巡ります。</p>
+<a id="save" hidden download><span>↓　PDFをダウンロード</span><small></small></a></div>
+<noscript><a href="https://github.com/kameluke/2027Dialy#readme">全5種類のダウンロード一覧</a></noscript></div>
+</div>
+<figure><img id="page" src="week.png" alt="Monthly Mix 週間ページ">
+<nav aria-label="ページ見本"><button data-id="year" aria-pressed="false">年間</button><button data-id="month" aria-pressed="false">月間</button><button data-id="week" aria-pressed="true">週間</button><button data-id="memo" aria-pressed="false">方眼</button></nav>
+<figcaption aria-live="polite">Monthly Mix　／　週間 · 5時から23時まで</figcaption></figure>
+</section>
+<article><div><h2>Goodnotesに読み込む</h2><p>色を選んでPDFを保存し、iPadの共有メニューからGoodnotesに読み込みます。ページ内のリンクは閲覧モードでタップできます。</p></div>
+<div><h2>月や週を行き来する</h2><p>年間カレンダーの月名から月間へ、日付から週間へ。左上の「2027」で年間に戻り、「Memo」で各月の方眼2ページを切り替えられます。</p></div></article>
+</main>
+<footer><a href="https://github.com/kameluke/2027Dialy">GitHub ↗</a><div class="support-buttons">
+      <a href="https://ko-fi.com/R5R01LNAG4" target="_blank" rel="noopener">
+        <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Ko-fiで活動を応援する / Support me on Ko-fi">
+      </a>
+      <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="takeshikamel" data-color="#5F7FFF" data-emoji="☕" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00"></script><a class="fallback" href="https://www.buymeacoffee.com/takeshikamel" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
+    </div></footer>
 <script>
-const notes={year:'日本の祝日と振替休日を淡い赤で表示。',month:'週ごとの目標と、月のタスクやメモを一緒に。',week:document.querySelector('#hint').textContent,memo:'各月に2ページ。図やアイデアを書き込める5 mm方眼。'};
-const buttons=document.querySelectorAll('button'),pic=document.querySelector('#page');
-buttons.forEach(b=>b.onclick=()=>{buttons.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));pic.src=b.dataset.id+'.png';pic.alt=b.textContent+'ページ';document.querySelector('#hint').textContent=notes[b.dataset.id]});
+const $=s=>document.querySelector(s), colors=document.querySelectorAll('[data-key]'),tabs=document.querySelectorAll('[data-id]');
+const tones={SoftGrey:'#505458',MistBlue:'#405D73',SageGreen:'#486456',DustyLavender:'#605477',MonthlyMix:'#344e62'};
+const notes={year:'年間 · 祝日と振替休日を表示',month:'月間 · 週の目標とタスク',week:'週間 · 5時から23時まで',memo:'方眼 · 5 mm角、毎月2ページ'};
+let key='MonthlyMix',nameLabel='Monthly Mix',view='week';
+function preview(){
+ $('#page').src=key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png';
+ $('#page').alt=nameLabel+' '+notes[view];$('figcaption').textContent=nameLabel+'　／　'+notes[view];
+}
+colors.forEach(b=>b.onclick=()=>{
+ key=b.dataset.key;nameLabel=b.dataset.name;colors.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));
+ document.documentElement.style.setProperty('--tone',tones[key]);
+ $('#hint').hidden=true;$('#save').href='Diary2027_Wide_'+key+'.pdf';$('#save small').textContent=nameLabel;$('#save').hidden=false;preview();
+});
+tabs.forEach(b=>b.onclick=()=>{view=b.dataset.id;tabs.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));preview()});
 </script></body></html>
