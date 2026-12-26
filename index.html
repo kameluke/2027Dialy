@@ -77,6 +77,9 @@ footer .support-buttons .bmc-btn .bmc-btn-text{width:auto!important;min-width:0!
 footer .support-buttons .bmc-btn svg{width:18px!important;height:21px!important}
 footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 @media(max-width:840px){.selector{margin-top:0}.periods{max-width:430px}}
+.history{width:min(1190px,90%);margin:0 auto;padding:30px 0 50px;border-top:1px solid var(--rule)}
+.history h2{font-size:18px;margin-bottom:14px}.history table{border-collapse:collapse;width:100%;font-size:14px;color:#53656f;line-height:1.75}.history th,.history td{padding:12px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}.history th{color:var(--ink);font-weight:600}.history time{font-variant-numeric:tabular-nums;white-space:nowrap}.history :is(th,td):first-child{width:155px;padding-right:18px}
+@media(max-width:600px){.history table{font-size:13px}.history :is(th,td):first-child{width:104px;padding-right:12px}}
 </style></head>
 <body>
 <header><div class="brand" aria-hidden="true"><i></i><i></i><i></i></div><span>PDF PLANNER &nbsp; / &nbsp; 2027</span></header>
@@ -130,6 +133,16 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
       </a>
       <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="takeshikamel" data-color="#5F7FFF" data-emoji="" data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00"></script><a class="fallback" href="https://www.buymeacoffee.com/takeshikamel" target="_blank" rel="noopener">☕ Buy Me a Coffee</a>
     </div><a href="https://github.com/kameluke/2027Dialy">GitHub ↗</a></footer>
+<section class="history" aria-labelledby="updates">
+<h2 id="updates">更新履歴</h2>
+<table><thead><tr><th scope="col">日付</th><th scope="col">修正内容</th></tr></thead>
+<tbody>
+<tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>週間ページの背景を白に変更。時刻の数字を中央にそろえ、予定表の余白を詰めて記入欄を広げました。</td></tr>
+<tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>月間ページ左上の月名から年間カレンダーに戻れるようにし、配布ページの支援ボタンの表示ずれを修正しました。</td></tr>
+<tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>4月始まり版（2027年4月〜2028年3月）を5色追加。開始月と色を選んでダウンロードできるようにしました。</td></tr>
+<tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>1月始まり版（2027年1月〜12月）を公開し、単色4種類と月替わり版の見本を掲載しました。</td></tr>
+</tbody></table>
+</section>
 <script>
 const $=s=>document.querySelector(s), colors=document.querySelectorAll('[data-key]'),tabs=document.querySelectorAll('[data-id]');
 const tones={SoftGrey:'#505458',MistBlue:'#405D73',SageGreen:'#486456',DustyLavender:'#605477',MonthlyMix:'#344e62'};
