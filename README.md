@@ -1,16 +1,26 @@
-# 2027 Diary · Monthly Mix
+# 2027 Diary | Kameluke
 
-iPadで手書きするための、日曜始まりのリンク付きPDF手帳です。年間カレンダーの日付をタップすると、その週の予定をすぐに書き込めます。
+iPadで手書きできる、日曜始まりのリンク付きPDF手帳です。全5種類とも横向き16:10、全91ページで、レイアウトと掲載内容は共通です。
 
-**[PDFをダウンロード（約760 KB）](./Diary2027_Wide_MonthlyMix.pdf?raw=1)**　·　[PDFをプレビュー](./Diary2027_Wide_MonthlyMix.pdf)
+**[配布ページで色とページ見本を見る](https://kameluke.github.io/2027Dialy/)**
+
+| バージョン | 配色 | 週間の見本 | PDF |
+| --- | --- | --- | --- |
+| Soft Grey | ソフトグレー | [見本](./SoftGrey.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_SoftGrey.pdf) |
+| Mist Blue | ミストブルー | [見本](./MistBlue.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_MistBlue.pdf) |
+| Sage Green | セージグリーン | [見本](./SageGreen.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_SageGreen.pdf) |
+| Dusty Lavender | ダスティラベンダー | [見本](./DustyLavender.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_DustyLavender.pdf) |
+| Monthly Mix | 月替わりの3色 | [見本](./week.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_MonthlyMix.pdf) |
+
+Monthly Mix は1月から青、緑、ラベンダーの順に毎月色が変わります。ほかの4種類は年間を通して同じ色です。
 
 PDFがブラウザで開いた場合は、共有メニューからGoodnotesに読み込んでください。
 
-![1月の週間ページ。朝5時から夜23時までの予定と自由記入欄](./week.png)
+![Monthly Mix の1月の週間ページ。朝5時から夜23時までの予定と自由記入欄](./week.png)
 
 ## 手帳の内容
 
-全91ページ。横向き16:10で、日本の祝日・振替休日を英語で表記しています。月ごとにミストブルー、セージグリーン、ダスティラベンダーの順に色が変わります。
+全91ページ。横向き16:10で、日本の祝日・振替休日を英語で表記しています。
 
 | ページ | 使い方 |
 | --- | --- |
