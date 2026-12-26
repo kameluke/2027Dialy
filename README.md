@@ -6,17 +6,17 @@ iPadで手書きできる、日曜始まりのリンク付きPDF手帳です。1
 
 | バージョン | 配色 | 週間の見本 | 2027年1月〜12月 | 2027年4月〜2028年3月 |
 | --- | --- | --- | --- | --- |
-| Soft Grey | ソフトグレー | [見本](./SoftGrey.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_SoftGrey.pdf?v=2) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_SoftGrey.pdf?v=2) |
-| Mist Blue | ミストブルー | [見本](./MistBlue.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_MistBlue.pdf?v=2) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_MistBlue.pdf?v=2) |
-| Sage Green | セージグリーン | [見本](./SageGreen.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_SageGreen.pdf?v=2) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_SageGreen.pdf?v=2) |
-| Dusty Lavender | ダスティラベンダー | [見本](./DustyLavender.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_DustyLavender.pdf?v=2) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_DustyLavender.pdf?v=2) |
-| Monthly Mix | 月替わりの3色 | [見本](./week.png) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_MonthlyMix.pdf?v=2) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_MonthlyMix.pdf?v=2) |
+| Soft Grey | ソフトグレー | [見本](./SoftGrey.png?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_SoftGrey.pdf?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_SoftGrey.pdf?v=3) |
+| Mist Blue | ミストブルー | [見本](./MistBlue.png?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_MistBlue.pdf?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_MistBlue.pdf?v=3) |
+| Sage Green | セージグリーン | [見本](./SageGreen.png?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_SageGreen.pdf?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_SageGreen.pdf?v=3) |
+| Dusty Lavender | ダスティラベンダー | [見本](./DustyLavender.png?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_DustyLavender.pdf?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_DustyLavender.pdf?v=3) |
+| Monthly Mix | 月替わりの3色 | [見本](./week.png?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_MonthlyMix.pdf?v=3) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_MonthlyMix.pdf?v=3) |
 
 Monthly Mix は開始月から青、緑、ラベンダーの順に毎月色が変わります。ほかの4種類は年間を通して同じ色です。
 
 PDFがブラウザで開いた場合は、共有メニューからGoodnotesに読み込んでください。
 
-![Monthly Mix の1月の週間ページ。朝5時から夜23時までの予定と自由記入欄](./week.png)
+![Monthly Mix の1月の週間ページ。朝5時から夜23時までの予定と自由記入欄](./week.png?v=3)
 
 ## 手帳の内容
 
@@ -31,7 +31,7 @@ PDFがブラウザで開いた場合は、共有メニューからGoodnotesに�
 
 月間・週間・方眼の左上にある「2027」をタップすると年間カレンダーに戻れます。Goodnotesでリンクを開くときは閲覧モードに切り替えてください。
 
-[年間の見本](./year.png) · [月間の見本](./month.png) · [方眼の見本](./memo.png)
+[年間の見本](./year.png?v=3) · [月間の見本](./month.png?v=3) · [方眼の見本](./memo.png?v=3)
 
 2028年の祝日は予定です。春分の日は[国立天文台の予測](https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/cande/phenomena_sy.cgi?year=2028)に基づき3月20日としています。
 

@@ -101,7 +101,7 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 <a id="save" hidden download><span>↓　PDFをダウンロード</span><small></small></a></div>
 <noscript><a href="https://github.com/kameluke/2027Dialy#readme">全5種類のダウンロード一覧</a></noscript></div>
 </div>
-<figure><img id="page" src="week.png" alt="Monthly Mix 週間ページ">
+<figure><img id="page" src="week.png?v=3" alt="Monthly Mix 週間ページ">
 <nav aria-label="ページ見本"><button data-id="year" aria-pressed="false">年間</button><button data-id="month" aria-pressed="false">月間</button><button data-id="week" aria-pressed="true">週間</button><button data-id="memo" aria-pressed="false">方眼</button></nav>
 <figcaption aria-live="polite">Monthly Mix　／　週間 · 5時から23時まで</figcaption></figure>
 </section>
@@ -138,10 +138,10 @@ let april=false,selected=false;let key='MonthlyMix',nameLabel='Monthly Mix',view
 function preview(){
  $('#notice').hidden=!april;
  if(selected){
- $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf?v=2';
+ $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf?v=3';
  $('#save small').textContent=(april?'4月':'1月')+' · '+nameLabel;
  }
- $('#page').src=april?'april/'+key+'-'+view+'.png':key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png';
+ $('#page').src=(april?'april/'+key+'-'+view+'.png':key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png')+'?v=3';
  $('#page').alt=nameLabel+' '+notes[view];$('figcaption').textContent=nameLabel+'　／　'+notes[view];
 }
 const periods=document.querySelectorAll('[data-start]');
