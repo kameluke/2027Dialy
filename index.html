@@ -104,7 +104,7 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 <a id="save" hidden download><span>↓　PDFをダウンロード</span><small></small></a></div>
 <noscript><a href="https://github.com/kameluke/2027Dialy#readme">全5種類のダウンロード一覧</a></noscript></div>
 </div>
-<figure><img id="page" src="week.png?v=3" alt="Monthly Mix 週間ページ">
+<figure><img id="page" src="week.png?v=4" alt="Monthly Mix 週間ページ">
 <nav aria-label="ページ見本"><button data-id="year" aria-pressed="false">年間</button><button data-id="month" aria-pressed="false">月間</button><button data-id="week" aria-pressed="true">週間</button><button data-id="memo" aria-pressed="false">方眼</button></nav>
 <figcaption aria-live="polite">Monthly Mix　／　週間 · 5時から23時まで</figcaption></figure>
 </section>
@@ -137,6 +137,7 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 <h2 id="updates">更新履歴</h2>
 <table><thead><tr><th scope="col">日付</th><th scope="col">修正内容</th></tr></thead>
 <tbody>
+<tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>週間ページの外側の余白を月間ページに合わせました。7曜日の幅は均等に保ち、曜日の見出しとメモ欄に淡いテーマカラーを加えました。</td></tr>
 <tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>週間ページの背景を白に変更。時刻の数字を中央にそろえ、予定表の余白を詰めて記入欄を広げました。</td></tr>
 <tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>月間ページ左上の月名から年間カレンダーに戻れるようにし、配布ページの支援ボタンの表示ずれを修正しました。</td></tr>
 <tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>4月始まり版（2027年4月〜2028年3月）を5色追加。開始月と色を選んでダウンロードできるようにしました。</td></tr>
@@ -151,10 +152,10 @@ let april=false,selected=false;let key='MonthlyMix',nameLabel='Monthly Mix',view
 function preview(){
  $('#notice').hidden=!april;
  if(selected){
- $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf?v=3';
+ $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf?v=4';
  $('#save small').textContent=(april?'4月':'1月')+' · '+nameLabel;
  }
- $('#page').src=(april?'april/'+key+'-'+view+'.png':key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png')+'?v=3';
+ $('#page').src=(april?'april/'+key+'-'+view+'.png':key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png')+'?v=4';
  $('#page').alt=nameLabel+' '+notes[view];$('figcaption').textContent=nameLabel+'　／　'+notes[view];
 }
 const periods=document.querySelectorAll('[data-start]');
