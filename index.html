@@ -138,7 +138,7 @@ let april=false,selected=false;let key='MonthlyMix',nameLabel='Monthly Mix',view
 function preview(){
  $('#notice').hidden=!april;
  if(selected){
- $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf';
+ $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf?v=2';
  $('#save small').textContent=(april?'4月':'1月')+' · '+nameLabel;
  }
  $('#page').src=april?'april/'+key+'-'+view+'.png':key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png';
