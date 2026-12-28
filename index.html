@@ -80,6 +80,11 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 .history{width:min(1190px,90%);margin:0 auto;padding:30px 0 50px;border-top:1px solid var(--rule)}
 .history h2{font-size:18px;margin-bottom:14px}.history table{border-collapse:collapse;width:100%;font-size:14px;color:#53656f;line-height:1.75}.history th,.history td{padding:12px 0;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule)}.history th{color:var(--ink);font-weight:600}.history time{font-variant-numeric:tabular-nums;white-space:nowrap}.history :is(th,td):first-child{width:155px;padding-right:18px}
 @media(max-width:600px){.history table{font-size:13px}.history :is(th,td):first-child{width:104px;padding-right:12px}}
+.habit-story{display:grid;grid-template-columns:1fr 1.25fr;gap:6%;align-items:center;margin:clamp(42px,6vw,84px) 0 18px;padding-top:clamp(36px,5vw,68px);border-top:1px solid var(--rule)}
+.habit-story .eyebrow{color:var(--tone);font-size:13px;letter-spacing:.09em;font-weight:600}
+.habit-story h3{font-size:clamp(25px,2.7vw,38px);margin:10px 0 18px;line-height:1.4}
+.habit-story p{max-width:30em}.habit-story p+p{margin-top:14px}
+@media(max-width:800px){.habit-story{grid-template-columns:1fr;gap:24px}.habit-story p{max-width:none}}
 </style></head>
 <body>
 <header><div class="brand" aria-hidden="true"><i></i><i></i><i></i></div><span>PDF PLANNER &nbsp; / &nbsp; 2027</span></header>
@@ -88,7 +93,7 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 <div class="copy">
 <div class="top"><h1>2027 Dialy</h1>
 <p class="intro">一年の目標から、毎日の習慣まで。<br>iPadで使える日曜始まりの手書き手帳です。</p>
-<div class="meta"><span>全104ページ</span><span>横向き 16:10</span><span>日本の祝日入り</span></div><p style="font-size:12px;color:var(--muted);margin-top:8px">最終更新 <time datetime="2026-12-28T12:41:00+09:00">2026.12.28 12:41 JST</time></p></div>
+<div class="meta"><span>全104ページ</span><span>横向き 16:10</span><span>日本の祝日入り</span></div><p style="font-size:12px;color:var(--muted);margin-top:8px">最終更新 <time datetime="2026-12-28">2026.12.28</time></p></div>
 <div class="selector"><h2 id="period-title">始まりを選ぶ</h2>
 <div class="periods" role="group" aria-labelledby="period-title">
 <button data-start="jan" aria-pressed="true">1月始まり<small>2027年1月〜12月</small></button>
@@ -104,7 +109,7 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 <a id="save" hidden download><span>↓　PDFをダウンロード</span><small></small></a></div>
 <noscript><a href="https://github.com/kameluke/2027Dialy#readme">全5種類のダウンロード一覧</a></noscript></div>
 </div>
-<figure><img id="page" src="week.png?v=5" alt="Monthly Mix 週間ページ">
+<figure><img id="page" src="week.png?v=6" alt="Monthly Mix 週間ページ">
 <nav aria-label="ページ見本"><button data-id="goals" aria-pressed="false">目標</button><button data-id="year" aria-pressed="false">年間</button><button data-id="month" aria-pressed="false">月間</button><button data-id="habits" aria-pressed="false">習慣</button><button data-id="week" aria-pressed="true">週間</button><button data-id="memo" aria-pressed="false">方眼</button></nav>
 <figcaption aria-live="polite">Monthly Mix　／　週間 · 5時から23時まで</figcaption></figure>
 </section>
@@ -121,6 +126,14 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 <div class="art graph" aria-hidden="true"><svg viewBox="0 0 250 108" width="240" fill="none" stroke="#776993" stroke-width="3.5" stroke-linecap="round"><path d="M23 77C63 67 120 2 94 22S53 109 108 66S136 49 133 65Q130 76 155 56C165 48 146 76 173 66Q199 55 223 58"/><path d="M98 89Q157 76 204 80" stroke-width="2"/></svg></div>
 <h3>余白に、ひらめきを。</h3><p>毎月2ページ、合計24ページの5 mm方眼。予定の隣に残したいアイデアも、描きかけの図も、Memoからすぐに。</p></section>
 </div>
+<section class="feature habit-story" aria-labelledby="habit-title">
+<div><div class="eyebrow">Habit Tracker</div>
+<h3 id="habit-title">続けた日が、ひと目で。</h3>
+<p>読書、運動、早起き。続けたい習慣を毎月15項目まで書き込めます。できた日は5 mm角のマスに好きな印を。グレーの日曜日が、週の区切りです。</p>
+<p>月末には、続けられた日数を「Total」に書き込み、うまくいったことと、来月変えたいことを振り返れます。</p>
+<p>月間・週間ページの「Habits」から開けます。日付をタップするとその週へ、左上の月名をタップするとその月へ戻れます。</p></div>
+<figure><img id="habit-example" loading="lazy" src="habits.png?v=6" alt="Monthly Mix の習慣記録と月末の振り返り欄"></figure>
+</section>
 <details><summary>Goodnotesで使い始めるには</summary><ol>
 <li>開始月とカラーを選び、「PDFをダウンロード」をタップします。</li>
 <li>iPadで保存したPDFを開き、共有メニューからGoodnotesに読み込みます。</li>
@@ -135,9 +148,9 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
     </div><a href="https://github.com/kameluke/2027Dialy">GitHub ↗</a></footer>
 <section class="history" aria-labelledby="updates">
 <h2 id="updates">更新履歴</h2>
-<table><thead><tr><th scope="col">更新日時</th><th scope="col">修正内容</th></tr></thead>
+<table><thead><tr><th scope="col">更新日</th><th scope="col">修正内容</th></tr></thead>
 <tbody>
-<tr><td><time datetime="2026-12-28T12:41:00+09:00">2026.12.28<br>12:41 JST</time></td><td>全10版に、年間目標と3〜5年先のビジョン、四半期ごとの目標を見渡せる「Vision &amp; Goals」を追加。各月の「Habit Tracker」では15項目を記録できます。日曜はグレーで示し、日付からその週へ移動できます。</td></tr>
+<tr><td><time datetime="2026-12-28">2026.12.28</time></td><td>全10版に、年間目標と3〜5年先のビジョン、四半期ごとの目標を見渡せる「Vision &amp; Goals」を追加。各月の「Habit Tracker」では15項目を記録できます。見出しを月名の上に小さく配置しました。日曜はグレーで示し、日付からその週へ移動できます。</td></tr>
 <tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>週間ページの外側の余白を月間ページに合わせました。7曜日の幅は均等に保ち、曜日の見出しとメモ欄に淡いテーマカラーを加えました。</td></tr>
 <tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>週間ページの背景を白に変更。時刻の数字を中央にそろえ、予定表の余白を詰めて記入欄を広げました。</td></tr>
 <tr><td><time datetime="2026-12-26">2026.12.26</time></td><td>月間ページ左上の月名から年間カレンダーに戻れるようにし、配布ページの支援ボタンの表示ずれを修正しました。</td></tr>
@@ -151,12 +164,14 @@ const tones={SoftGrey:'#505458',MistBlue:'#405D73',SageGreen:'#486456',DustyLave
 const notes={goals:'目標 · 年間と四半期、3〜5年先のビジョン',habits:'習慣 · 毎月15項目と振り返り',year:'年間 · 祝日と振替休日を表示',month:'月間 · 週の目標とタスク',week:'週間 · 5時から23時まで',memo:'方眼 · 5 mm角、毎月2ページ'};
 let april=false,selected=false;let key='MonthlyMix',nameLabel='Monthly Mix',view='week';
 function preview(){
+ $('#habit-example').src=(april?'april/'+key+'-habits':key==='MonthlyMix'?'habits':key+'-habits')+'.png?v=6';
+ $('#habit-example').alt=nameLabel+' の習慣記録と月末の振り返り欄';
  $('#notice').hidden=!april;
  if(selected){
- $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf?v=5';
+ $('#save').href=(april?'april/Diary2027_April_':'Diary2027_Wide_')+key+'.pdf?v=6';
  $('#save small').textContent=(april?'4月':'1月')+' · '+nameLabel;
  }
- $('#page').src=(april?'april/'+key+'-'+view+'.png':key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png')+'?v=5';
+ $('#page').src=(april?'april/'+key+'-'+view+'.png':key==='MonthlyMix'?view+'.png':key+(view==='week'?'':'-'+view)+'.png')+'?v=6';
  $('#page').alt=nameLabel+' '+notes[view];$('figcaption').textContent=nameLabel+'　／　'+notes[view];
 }
 const periods=document.querySelectorAll('[data-start]');
