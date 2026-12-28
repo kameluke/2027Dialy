@@ -85,7 +85,20 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 .habit-story h3{font-size:clamp(25px,2.7vw,38px);margin:10px 0 18px;line-height:1.4}
 .habit-story p{max-width:30em}.habit-story p+p{margin-top:14px}
 @media(max-width:800px){.habit-story{grid-template-columns:1fr;gap:24px}.habit-story p{max-width:none}}
-</style></head>
+</style><style>
+#km-support{box-sizing:border-box;max-width:740px;margin:0 auto;font:14px/1.65 system-ui,sans-serif;text-align:center;color:#415464}
+#km-support [hidden]{display:none!important}
+#km-support aside,#km-support details[open]{box-sizing:border-box;padding:16px 38px 16px 18px;margin:12px 0;background:#f1f7f6;color:#234845;border:1px solid #c9dfda;border-radius:14px;text-align:left;position:relative}
+#km-support p{font:inherit;color:inherit;margin:5px 0 10px}
+#km-support a,#km-support button{display:inline-block;width:auto;height:auto;font:600 13px/1.6 system-ui,sans-serif;padding:7px 11px;border:0;border-radius:9px;background:#e4f1ef;color:#175851;text-decoration:none;cursor:pointer;margin:3px 0}
+#km-support aside a:first-of-type,#km-support a:hover{background:#20655d;color:white}
+#km-support aside button{position:absolute;right:3px;top:0;font-size:20px;background:transparent;color:#234845}
+#km-support summary{cursor:pointer;font-size:12px}
+#km-support .km-links,#km-support details{padding:14px 6px;font-size:13px;background:#fff;color:#415464;border-radius:10px}
+#km-support:has(aside:not([hidden])) .km-links{display:none}
+@media print{#km-support{display:none!important}}
+</style>
+</head>
 <body>
 <header><div class="brand" aria-hidden="true"><i></i><i></i><i></i></div><span>PDF PLANNER &nbsp; / &nbsp; 2027</span></header>
 <main>
@@ -107,6 +120,18 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 </div>
 <div id="download" aria-live="polite"><p id="hint">Mix は月ごとに青、緑、ラベンダーが巡ります。</p>
 <a id="save" hidden download><span>↓　PDFをダウンロード</span><small></small></a></div>
+<div id="km-support" data-page="diary">
+<aside role="status" hidden>
+<button type="button" aria-label="閉じる / Close">×</button>
+<strong>手帳を選んでくださり、ありがとうございます。</strong>
+<p>使ってみて気に入ったら、来年版の制作をコーヒー1杯分で応援していただけると嬉しいです。</p>
+<a href="https://ko-fi.com/R5R01LNAG4" target="_blank" rel="noopener noreferrer">☕ Ko-fi</a> <a href="https://www.buymeacoffee.com/takeshikamel" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a></aside>
+
+<details hidden><summary>アクセス解析 / Analytics</summary>
+Google Analytics のCookieで閲覧・操作回数を集計します。入力値や計算結果は送りません。設定はいつでも変更できます。<br>
+Optional Google Analytics cookies count visits and actions. No input values or results are sent.<br>
+<button type="button" data-choice="yes">許可 / Allow</button> <button type="button" data-choice="no">拒否 / Decline</button></details>
+</div>
 <noscript><a href="https://github.com/kameluke/2027Dialy#readme">全5種類のダウンロード一覧</a></noscript></div>
 </div>
 <figure><img id="page" src="week.png?v=6" alt="Monthly Mix 週間ページ">
@@ -182,5 +207,6 @@ colors.forEach(b=>b.onclick=()=>{selected=true;
  $('#hint').hidden=true;$('#save').hidden=false;preview();
 });
 tabs.forEach(b=>b.onclick=()=>{view=b.dataset.id;tabs.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));preview()});
-</script></body></html>
+</script><script src="support.js?v=1"></script>
+</body></html>
 
