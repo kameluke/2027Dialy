@@ -5,7 +5,7 @@
   const diary = page === 'diary';
   const tool = !diary && page !== 'home';
   const panel = root.querySelector('aside');
-  const setting = root.querySelector('details');
+  const setting = document.querySelector('#km-analytics details') || root.querySelector('details');
   const read = key => { try { return localStorage.getItem('km:' + key); } catch { return null; } };
   const write = (key, value) => { try { localStorage.setItem('km:' + key, value); } catch {} };
   const quiet = diary ? 'quiet-diary' : 'quiet-tools';
@@ -36,7 +36,7 @@
   }
   if (/^G-[A-Z0-9]+$/.test(id) && location.protocol === 'https:' && !navigator.globalPrivacyControl) {
     setting.hidden = false;
-    setting.open = !read('analytics');
+    setting.open = false;
     analytics(read('analytics') === 'yes');
     setting.addEventListener('click', e => {
       const choice = e.target.dataset.choice;
