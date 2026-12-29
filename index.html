@@ -101,6 +101,7 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 #km-analytics summary{color:#637174;font-weight:400;text-align:center}
 #km-analytics summary:after{float:none;margin-left:6px}
 @media print{#km-support,#km-analytics{display:none!important}}
+#km-support button[hidden],#km-analytics button[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -186,10 +187,11 @@ footer .support-buttons:has(.bmc-btn) .fallback{display:none!important}
 </tbody></table>
 </section>
 <div id="km-analytics">
-<details hidden><summary>アクセス解析 / Analytics</summary>
-Google Analytics のCookieで閲覧やダウンロードなどの操作を集計します。設定はいつでも変更できます。<br>
-Optional Google Analytics cookies count visits and actions.<br>
-<button type="button" data-choice="yes">許可 / Allow</button> <button type="button" data-choice="no">拒否 / Decline</button></details>
+<details hidden><summary>アクセス解析 / Microsoft Clarity</summary>
+サイトの改善のため、Microsoft Clarityでクリックやスクロールなどの操作を記録し、ヒートマップとセッション再生に利用します。ClarityのCookieは使用しません。設定はこのブラウザで両サイトに適用されます。変更するとページを再読み込みします。<br>
+Microsoft Clarity records interactions for heatmaps and session replay without Clarity cookies. This setting applies to both sites in this browser. Changes reload the page.<br>
+<a href="https://privacy.microsoft.com/ja-jp/privacystatement" target="_blank" rel="noopener noreferrer">Microsoft プライバシー声明</a><br>
+<button type="button" data-choice="yes">解析を再開 / Enable</button> <button type="button" data-choice="no">解析を停止 / Disable</button></details>
 </div>
 <script>
 const $=s=>document.querySelector(s), colors=document.querySelectorAll('[data-key]'),tabs=document.querySelectorAll('[data-id]');
@@ -215,6 +217,6 @@ colors.forEach(b=>b.onclick=()=>{selected=true;
  $('#hint').hidden=true;$('#save').hidden=false;preview();
 });
 tabs.forEach(b=>b.onclick=()=>{view=b.dataset.id;tabs.forEach(v=>v.setAttribute('aria-pressed',String(v===b)));preview()});
-</script><script src="support.js?v=2"></script>
+</script><script src="support.js?v=3"></script>
 </body></html>
 
