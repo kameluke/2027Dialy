@@ -4,15 +4,15 @@
 
 iPadで手書きできる、日曜始まりのリンク付きPDF手帳です。1月始まりと4月始まりの各5色。いずれも横向き16:10、全104ページで、レイアウトと掲載内容は共通です。
 
-**[配布ページで色とページ見本を見る](https://kameluke.github.io/2027Dialy/)**
+**[配布ページで色とページ見本を見る](https://kameluke.github.io/2027Diary/)**
 
 | バージョン | 配色 | 週間の見本 | 2027年1月〜12月 | 2027年4月〜2028年3月 |
 | --- | --- | --- | --- | --- |
-| Soft Grey | ソフトグレー | [見本](./SoftGrey.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_SoftGrey.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_SoftGrey.pdf?v=6) |
-| Mist Blue | ミストブルー | [見本](./MistBlue.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_MistBlue.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_MistBlue.pdf?v=6) |
-| Sage Green | セージグリーン | [見本](./SageGreen.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_SageGreen.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_SageGreen.pdf?v=6) |
-| Dusty Lavender | ダスティラベンダー | [見本](./DustyLavender.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_DustyLavender.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_DustyLavender.pdf?v=6) |
-| Monthly Mix | 月替わりの3色 | [見本](./week.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/Diary2027_Wide_MonthlyMix.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Dialy/april/Diary2027_April_MonthlyMix.pdf?v=6) |
+| Soft Grey | ソフトグレー | [見本](./SoftGrey.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/Diary2027_Wide_SoftGrey.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/april/Diary2027_April_SoftGrey.pdf?v=6) |
+| Mist Blue | ミストブルー | [見本](./MistBlue.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/Diary2027_Wide_MistBlue.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/april/Diary2027_April_MistBlue.pdf?v=6) |
+| Sage Green | セージグリーン | [見本](./SageGreen.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/Diary2027_Wide_SageGreen.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/april/Diary2027_April_SageGreen.pdf?v=6) |
+| Dusty Lavender | ダスティラベンダー | [見本](./DustyLavender.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/Diary2027_Wide_DustyLavender.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/april/Diary2027_April_DustyLavender.pdf?v=6) |
+| Monthly Mix | 月替わりの3色 | [見本](./week.png?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/Diary2027_Wide_MonthlyMix.pdf?v=6) | [ダウンロード](https://kameluke.github.io/2027Diary/april/Diary2027_April_MonthlyMix.pdf?v=6) |
 
 Monthly Mix は開始月から青、緑、ラベンダーの順に毎月色が変わります。ほかの4種類は年間を通して同じ色です。
 
