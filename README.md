@@ -20,6 +20,14 @@ PDFがブラウザで開いた場合は、共有メニューからGoodnotesに�
 
 ![Monthly Mix の1月の週間ページ。朝5時から夜23時までの予定と自由記入欄](./week.png?v=6)
 
+## 3か月カレンダー
+
+[色と四半期を選んで見本を見る](https://kameluke.github.io/2027Diary/#calendar)
+
+A4横・白背景の独立したPDFです。前月を左上に、各四半期の3か月を下段に配置しています。1ファイルで2027年の全4ページをダウンロードできます。
+
+[Soft Grey](https://kameluke.github.io/2027Diary/calendar/Calendar_2027_SoftGrey.pdf) · [Mist Blue](https://kameluke.github.io/2027Diary/calendar/Calendar_2027_MistBlue.pdf) · [Sage Green](https://kameluke.github.io/2027Diary/calendar/Calendar_2027_SageGreen.pdf) · [Dusty Lavender](https://kameluke.github.io/2027Diary/calendar/Calendar_2027_DustyLavender.pdf) · [Monthly Mix](https://kameluke.github.io/2027Diary/calendar/Calendar_2027_MonthlyMix.pdf)
+
 ## Research Refill ｜ 研究用リフィル
 
 [全9ページの見本とダウンロード](https://kameluke.github.io/2027Diary/refills/)
