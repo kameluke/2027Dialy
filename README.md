@@ -1,6 +1,6 @@
 # 2027 Diary | Kameluke
 
-最終更新 2026.12.29
+最終更新 2027.01.01
 
 iPadで手書きできる、日曜始まりのリンク付きPDF手帳です。1月始まりと4月始まりの各5色。いずれも横向き16:10、全104ページで、レイアウトと掲載内容は共通です。
 
@@ -19,6 +19,16 @@ Monthly Mix は開始月から青、緑、ラベンダーの順に毎月色が�
 PDFがブラウザで開いた場合は、共有メニューからGoodnotesに読み込んでください。
 
 ![Monthly Mix の1月の週間ページ。朝5時から夜23時までの予定と自由記入欄](./week.png?v=6)
+
+## Research Refill ｜ 研究用リフィル
+
+[全9ページの見本とダウンロード](https://kameluke.github.io/2027Diary/refills/)
+
+手帳本体とは別の、日付なしのPDFです。両方の開始月に対応し、単独でも使えます。実験予定、研究進捗、論文記録、執筆進捗、研究費申請、学会予定、ラボ会議、マウス系統管理、学生指導の9種類を収録しています。
+
+[Soft Grey](https://kameluke.github.io/2027Diary/refills/ResearchRefill_SoftGrey.pdf) · [Mist Blue](https://kameluke.github.io/2027Diary/refills/ResearchRefill_MistBlue.pdf) · [Sage Green](https://kameluke.github.io/2027Diary/refills/ResearchRefill_SageGreen.pdf) · [Dusty Lavender](https://kameluke.github.io/2027Diary/refills/ResearchRefill_DustyLavender.pdf) · [Monthly Mix](https://kameluke.github.io/2027Diary/refills/ResearchRefill_MonthlyMix.pdf)
+
+Monthly Mix はページごとに青、緑、ラベンダーの順に替わります。
 
 ## 手帳の内容
 
